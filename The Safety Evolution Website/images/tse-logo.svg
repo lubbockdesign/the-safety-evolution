@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 255" preserveAspectRatio="xMidYMid meet" role="img" aria-label="TSE">
+  <rect width="680" height="255" fill="#000000"></rect>
+  <g fill="#B9D870">
+    <polygon points="107,37 192,37 126,199 40,199"></polygon>
+    <polygon points="203,96 278,96 238,199 162,199"></polygon>
+  </g>
+  <text x="301" y="198" font-family="&#39;Helvetica Neue&#39;, Helvetica, Arial, sans-serif" font-weight="700" font-size="172" letter-spacing="-2" fill="#FFFFFF">TSE</text>
+</svg>

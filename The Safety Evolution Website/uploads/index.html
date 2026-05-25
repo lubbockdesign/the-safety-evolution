@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <title>The Safety Evolution | EHS Staffing &amp; Consulting for Data Centers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Safety Evolution is an expert-driven EHS staffing and consulting company specializing in data center operations. Based in Lubbock, TX — serving clients nationwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="nav.js" defer></script>
+</head>
+<body>
+
+<!-- ══ FIXED NAVBAR ══════════════════════════════════════════ -->
+<div id="main-menu">
+  <div class="container">
+    <div class="navbar-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="navbar-brand">
+        <div class="brand-mark">
+          <img src="images/tse-logo.svg" alt="The Safety Evolution Logo">
+        </div>
+        <div class="brand-name">
+          The Safety Evolution
+          <small>EHS Staffing &amp; Consulting</small>
+        </div>
+      </a>
+
+      <!-- Nav links -->
+      <div class="nav-collapse">
+        <ul id="menu-main">
+          <li class="current"><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Right: phone + CTA -->
+      <div class="navbar-right-info">
+        <a href="tel:4238887304" class="nav-phone">423-888-7304</a>
+        <a href="contact.html" class="btn-nav-cta">Get In Touch</a>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="navbar-toggle" onclick="toggleMobileNav()" aria-label="Toggle navigation">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+    </div>
+  </div>
+  <!-- Mobile nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About Us</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="tel:4238887304" style="color:#C5D866;">423-888-7304</a>
+  </div>
+</div>
+
+<!-- ══ PAGE BANNER ═══════════════════════════════════════════ -->
+<div class="page-banner">
+  <!-- SVG replacing photo — data center aesthetic -->
+  <svg class="banner-svg" viewBox="0 0 1400 340" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1400" height="340" fill="#0a0a0a"/>
+    <!-- Grid -->
+    <g stroke="#181818" stroke-width="1">
+      <line x1="0" y1="68" x2="1400" y2="68"/>
+      <line x1="0" y1="136" x2="1400" y2="136"/>
+      <line x1="0" y1="204" x2="1400" y2="204"/>
+      <line x1="0" y1="272" x2="1400" y2="272"/>
+      <line x1="140" y1="0" x2="140" y2="340"/>
+      <line x1="280" y1="0" x2="280" y2="340"/>
+      <line x1="420" y1="0" x2="420" y2="340"/>
+      <line x1="560" y1="0" x2="560" y2="340"/>
+      <line x1="700" y1="0" x2="700" y2="340"/>
+      <line x1="840" y1="0" x2="840" y2="340"/>
+      <line x1="980" y1="0" x2="980" y2="340"/>
+      <line x1="1120" y1="0" x2="1120" y2="340"/>
+      <line x1="1260" y1="0" x2="1260" y2="340"/>
+    </g>
+    <!-- Server rack units -->
+    <g fill="#141414" stroke="#252525" stroke-width="1">
+      <rect x="20" y="20" width="100" height="300" rx="2"/>
+      <rect x="130" y="20" width="100" height="300" rx="2"/>
+      <rect x="290" y="20" width="100" height="300" rx="2"/>
+      <rect x="400" y="20" width="100" height="300" rx="2"/>
+      <rect x="560" y="20" width="100" height="300" rx="2"/>
+      <rect x="670" y="20" width="100" height="300" rx="2"/>
+      <rect x="830" y="20" width="100" height="300" rx="2"/>
+      <rect x="940" y="20" width="100" height="300" rx="2"/>
+      <rect x="1100" y="20" width="100" height="300" rx="2"/>
+      <rect x="1210" y="20" width="100" height="300" rx="2"/>
+    </g>
+    <!-- Server slots -->
+    <g fill="#1a1a1a" stroke="#2d2d2d" stroke-width="0.5">
+      <rect x="28" y="28" width="84" height="10" rx="1"/>
+      <rect x="28" y="44" width="84" height="10" rx="1"/>
+      <rect x="28" y="60" width="84" height="10" rx="1"/>
+      <rect x="28" y="76" width="84" height="10" rx="1"/>
+      <rect x="28" y="92" width="84" height="10" rx="1"/>
+      <rect x="28" y="108" width="84" height="10" rx="1"/>
+      <rect x="28" y="124" width="84" height="10" rx="1"/>
+      <rect x="28" y="140" width="84" height="10" rx="1"/>
+      <rect x="28" y="156" width="84" height="10" rx="1"/>
+      <rect x="28" y="172" width="84" height="10" rx="1"/>
+      <rect x="28" y="188" width="84" height="10" rx="1"/>
+      <rect x="28" y="204" width="84" height="10" rx="1"/>
+      <rect x="138" y="28" width="84" height="10" rx="1"/>
+      <rect x="138" y="44" width="84" height="10" rx="1"/>
+      <rect x="138" y="60" width="84" height="10" rx="1"/>
+      <rect x="138" y="76" width="84" height="10" rx="1"/>
+      <rect x="138" y="92" width="84" height="10" rx="1"/>
+      <rect x="138" y="108" width="84" height="10" rx="1"/>
+      <rect x="138" y="124" width="84" height="10" rx="1"/>
+      <rect x="138" y="140" width="84" height="10" rx="1"/>
+      <rect x="298" y="28" width="84" height="10" rx="1"/>
+      <rect x="298" y="44" width="84" height="10" rx="1"/>
+      <rect x="298" y="60" width="84" height="10" rx="1"/>
+      <rect x="298" y="76" width="84" height="10" rx="1"/>
+      <rect x="298" y="92" width="84" height="10" rx="1"/>
+      <rect x="298" y="108" width="84" height="10" rx="1"/>
+      <rect x="408" y="28" width="84" height="10" rx="1"/>
+      <rect x="408" y="44" width="84" height="10" rx="1"/>
+      <rect x="408" y="60" width="84" height="10" rx="1"/>
+      <rect x="408" y="76" width="84" height="10" rx="1"/>
+      <rect x="408" y="92" width="84" height="10" rx="1"/>
+    </g>
+    <!-- Green LEDs -->
+    <g fill="#C5D866">
+      <circle cx="103" cy="33" r="3.5"/>
+      <circle cx="103" cy="49" r="3.5" opacity="0.5"/>
+      <circle cx="103" cy="65" r="3.5"/>
+      <circle cx="103" cy="81" r="3.5" opacity="0.7"/>
+      <circle cx="103" cy="97" r="3.5"/>
+      <circle cx="213" cy="33" r="3.5" opacity="0.8"/>
+      <circle cx="213" cy="49" r="3.5"/>
+      <circle cx="213" cy="65" r="3.5" opacity="0.4"/>
+      <circle cx="373" cy="33" r="3.5"/>
+      <circle cx="373" cy="49" r="3.5" opacity="0.6"/>
+      <circle cx="373" cy="65" r="3.5"/>
+      <circle cx="483" cy="33" r="3.5" opacity="0.9"/>
+      <circle cx="483" cy="49" r="3.5"/>
+      <circle cx="643" cy="33" r="3.5"/>
+      <circle cx="643" cy="49" r="3.5" opacity="0.7"/>
+      <circle cx="803" cy="33" r="3.5" opacity="0.5"/>
+      <circle cx="803" cy="49" r="3.5"/>
+      <circle cx="913" cy="33" r="3.5"/>
+      <circle cx="1073" cy="33" r="3.5" opacity="0.8"/>
+      <circle cx="1183" cy="33" r="3.5"/>
+      <circle cx="1183" cy="49" r="3.5" opacity="0.6"/>
+    </g>
+    <!-- Gradient overlays -->
+    <defs>
+      <linearGradient id="fadeB" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="50%" stop-color="#000" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#000" stop-opacity="0.88"/>
+      </linearGradient>
+    </defs>
+    <rect width="1400" height="340" fill="url(#fadeB)"/>
+  </svg>
+
+  <span class="overlay"></span>
+  <div class="page-intro">
+    <div class="page-title">
+      <div class="container">
+        <h1>EHS Staffing &amp; Consulting</h1>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ MAIN CONTENT ══════════════════════════════════════════ -->
+<div id="content-wrap">
+  <div class="container">
+    <div id="content" class="clearfix row">
+
+      <!-- ── LEFT COLUMN ───────────────────────────────── -->
+      <div id="main" class="col-sm-8" role="main">
+
+        <h1>EHS Staffing &amp; Consulting Services</h1>
+        <p>The Safety Evolution provides expert EHS staffing &amp; consulting services to data center operators and technology infrastructure companies nationwide. Our specialists understand what makes environmental, health, and safety roles in data center environments uniquely demanding — and we have the depth of expertise to meet those demands.</p>
+
+        <h2>Looking For Data Center EHS Professionals?</h2>
+        <p>The Safety Evolution delivers specialized staffing and consulting strategies for organizations that operate mission-critical data center facilities. Our team is led by senior EHS managers and specialists who bring hands-on experience in high-voltage environments, fire suppression systems, environmental compliance, and continuous-uptime operational demands.</p>
+
+        <h3>Industries We Serve:</h3>
+        <div class="list-cols">
+          <div class="list-col">
+            <ul>
+              <li>Data Center Operations</li>
+              <li>Technology Infrastructure</li>
+              <li>Cloud &amp; Colocation Facilities</li>
+              <li>Chemical Manufacturing</li>
+              <li>Construction</li>
+              <li>General Manufacturing</li>
+              <li>Heavy Industrial</li>
+            </ul>
+          </div>
+          <div class="list-col">
+            <ul>
+              <li>Pharmaceuticals</li>
+              <li>Medical Devices</li>
+              <li>Food &amp; Beverage</li>
+              <li>Environmental Consulting</li>
+              <li>Petrochemicals</li>
+              <li>Consumer Products</li>
+              <li>Specialty Chemicals</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr>
+
+        <h2>Why The Safety Evolution?</h2>
+        <p>When you work with our experienced team of EHS specialists and staffing professionals, we are confident we will exceed your expectations — especially in the complex, high-stakes world of data center operations.</p>
+
+        <h3>Clients Count On Us For:</h3>
+        <ul>
+          <li>Specialized data center EHS expertise</li>
+          <li>Senior-level specialists — not entry-level generalists</li>
+          <li>Shorter talent searches with more accurate results</li>
+          <li>Customized solutions tailored to your facility</li>
+          <li>Relationship-based consulting and ongoing support</li>
+          <li>Nationwide reach from our Lubbock, TX headquarters</li>
+          <li>Measurable reduction in incidents, fines, and downtime</li>
+        </ul>
+
+        <h2>Our Philosophy</h2>
+        <p>Much of our business is return business — from organizations that have seen real results and come back when their needs grow. At The Safety Evolution, professionalism, expertise, and integrity are at the core of how we operate. We don't just fill roles; we build lasting safety partnerships.</p>
+
+        <h3>Our EHS Staffing &amp; Consulting Services Include:</h3>
+        <ul>
+          <li>Executive Search &amp; Direct Hire Placement</li>
+          <li>Contract-to-Hire &amp; Contract Staffing</li>
+          <li>EHS Program Development &amp; Consulting</li>
+          <li>Regulatory Compliance Audits (OSHA, EPA, Local Codes)</li>
+          <li>Risk Assessment &amp; Hazard Mitigation Planning</li>
+          <li>Emergency Preparedness &amp; Response Planning</li>
+          <li>Safety Training Program Development</li>
+          <li>Fire &amp; Electrical Safety Management</li>
+        </ul>
+
+        <h3>Need Help Adding To Your EHS Team?</h3>
+        <p>When it comes to environmental, health, and safety hiring in data center environments, you can't afford to take chances. The right EHS professionals are essential to safety, compliance, and your peace of mind. Our specialized process connects you to the right EHS talent at the right time.</p>
+        <p><a class="btn btn-primary" href="contact.html">Get In Touch</a></p>
+
+        <hr>
+
+        <h1>Positions We Place</h1>
+        <p>We work closely with EHS professionals at every career level — from coordinators to vice presidents. Whether you're seeking a direct hire for a permanent role or need contract coverage during a critical project phase, The Safety Evolution can connect you with the right talent.</p>
+
+        <h2>EHS Roles We Fill:</h2>
+
+        <div class="list-cols">
+          <div class="list-col">
+            <ul>
+              <li>EHS Coordinator / Specialist / Engineer</li>
+              <li>EHS Manager / Senior Manager</li>
+              <li>EHS Director / Global Director</li>
+              <li>Vice President of EHS</li>
+              <li>Environmental Engineer / Manager</li>
+              <li>Industrial Hygienist</li>
+              <li>Process Safety Management Expert</li>
+            </ul>
+          </div>
+          <div class="list-col">
+            <ul>
+              <li>Risk Management Specialist</li>
+              <li>Regional EHS Manager</li>
+              <li>Corporate EHS Auditor</li>
+              <li>ESG / Sustainability Manager</li>
+              <li>Management of Change Coordinator</li>
+              <li>Regulatory / Compliance Specialist</li>
+              <li>Safety Coordinator / Engineer</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr>
+
+        <h3>Ready to Elevate Your Safety Standards?</h3>
+        <p>We have connected EHS professionals and organizations across the country. Let us help you build a safer, more compliant data center operation — starting today.</p>
+        <p><a class="btn btn-primary" href="contact.html">Contact Us Today</a></p>
+
+      </div><!-- #main -->
+
+      <!-- ── RIGHT SIDEBAR ──────────────────────────────── -->
+      <div id="main-sidebar" class="col-sm-4" role="complementary">
+
+        <!-- Widget: EHS Staffing -->
+        <div class="widget">
+          <h4 class="widgettitle">EHS Staffing</h4>
+          <div class="textwidget">
+            <p>Need specialized EHS professionals for your data center? We place experienced candidates fast.</p>
+            <a href="services.html" class="btn btn-primary btn-block">View Staffing Services</a>
+          </div>
+        </div>
+
+        <!-- Widget: EHS Consulting -->
+        <div class="widget">
+          <h4 class="widgettitle">EHS Consulting</h4>
+          <div class="textwidget">
+            <p>Need expert guidance on compliance, audits, or safety program development? We can help.</p>
+            <a href="services.html" class="btn btn-primary btn-block">View Consulting Services</a>
+          </div>
+        </div>
+
+        <!-- Widget: Contact Info -->
+        <div class="widget">
+          <h4 class="widgettitle">Contact Us</h4>
+          <div class="widget-contact-item">
+            <div class="widget-contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6.29 6.29l.93-.93a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="widget-contact-label">Phone</div>
+              <div class="widget-contact-val"><a href="tel:4238887304">423-888-7304</a></div>
+            </div>
+          </div>
+          <div class="widget-contact-item">
+            <div class="widget-contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="widget-contact-label">Email</div>
+              <div class="widget-contact-val"><a href="mailto:info@thesafetyevolution.com">info@thesafetyevolution.com</a></div>
+            </div>
+          </div>
+          <div class="widget-contact-item">
+            <div class="widget-contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="widget-contact-label">Location</div>
+              <div class="widget-contact-val">8606 County Road 6910<br>Lubbock, TX 79407</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Widget: Quick Links -->
+        <div class="widget">
+          <h4 class="widgettitle">Quick Links</h4>
+          <div class="textwidget">
+            <ul style="list-style:none; padding:0;">
+              <li style="border-bottom:1px solid #ddd; padding:7px 0;"><a href="services.html" style="color:#333; font-size:0.88rem;">→ &nbsp;EHS Staffing Services</a></li>
+              <li style="border-bottom:1px solid #ddd; padding:7px 0;"><a href="services.html" style="color:#333; font-size:0.88rem;">→ &nbsp;EHS Consulting Services</a></li>
+              <li style="border-bottom:1px solid #ddd; padding:7px 0;"><a href="about.html" style="color:#333; font-size:0.88rem;">→ &nbsp;About The Safety Evolution</a></li>
+              <li style="border-bottom:1px solid #ddd; padding:7px 0;"><a href="blog.html" style="color:#333; font-size:0.88rem;">→ &nbsp;EHS Blog &amp; Resources</a></li>
+              <li style="padding:7px 0;"><a href="contact.html" style="color:#333; font-size:0.88rem;">→ &nbsp;Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div><!-- #main-sidebar -->
+
+    </div><!-- #content -->
+  </div><!-- .container -->
+</div><!-- #content-wrap -->
+
+<!-- ══ FOOTER ════════════════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="container">
+
+    <div class="footer-widgets">
+      <!-- Col 1: Brand -->
+      <div class="footer-col">
+        <div class="footer-mark">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 18L10 6L14 14L17 9L20 14" stroke="#000" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="footer-brand-name">The Safety Evolution</div>
+        <div class="footer-brand-sub">EHS Staffing &amp; Consulting</div>
+        <p>Expert-driven environmental health and safety staffing and consulting, specializing in data center operations. Lubbock, TX — serving clients nationwide.</p>
+      </div>
+      <!-- Col 2: Services -->
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="services.html">EHS Staffing</a></li>
+          <li><a href="services.html">EHS Consulting</a></li>
+          <li><a href="services.html">Risk Assessment</a></li>
+          <li><a href="services.html">Emergency Preparedness</a></li>
+          <li><a href="services.html">Compliance Audits</a></li>
+          <li><a href="services.html">Safety Training</a></li>
+          <li><a href="services.html">Safety Culture Development</a></li>
+        </ul>
+      </div>
+      <!-- Col 3: Company -->
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog &amp; Resources</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <!-- Col 4: Contact -->
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <p><strong style="color:#C5D866;">Phone:</strong><br><a href="tel:4238887304" style="color:#aaa;">423-888-7304</a></p>
+        <p><strong style="color:#C5D866;">Email:</strong><br><a href="mailto:info@thesafetyevolution.com" style="color:#aaa;">info@thesafetyevolution.com</a></p>
+        <p><strong style="color:#C5D866;">Address:</strong><br>8606 County Road 6910<br>Lubbock, TX 79407</p>
+      </div>
+    </div>
+
+    <!-- SEO footer links -->
+    <div class="footer-seo-links">
+      <a href="services.html">EHS Staffing Services</a>
+      <a href="services.html">Data Center EHS</a>
+      <a href="services.html">EHS Consulting</a>
+      <a href="services.html">Risk Assessment</a>
+      <a href="services.html">OSHA Compliance</a>
+      <a href="services.html">Emergency Preparedness</a>
+      <a href="about.html">About TSE</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 The Safety Evolution. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms &amp; Conditions</a></p>
+      <p style="color:#444;">Lubbock, TX &mdash; Nationwide EHS Staffing &amp; Consulting</p>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  function toggleMobileNav() {
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+</script>
+
+</body>
+</html>
